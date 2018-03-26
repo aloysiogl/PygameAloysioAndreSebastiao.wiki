@@ -1,0 +1,1 @@
+Transform is a component which defines a position using a Vector2 from Pygame math standard library, a rotation a scale and a layer. All those attributes are related to spatial characteristics of an object.

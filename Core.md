@@ -1,9 +1,8 @@
 ## Overview
-A Scene contains all the game objects running, it is responsible for the management of game resources. This means it runs the game loop, therefore all game objects updates, all rendering on the screen, exit codes and collisions.
+The core is a static class with a single method, _start_. This method takes a single argument, the game name. The Core code initializes the game.
 
-## Main methods
-The scene has almost the same basic structure of a [GameObject](https://github.com/aloysiogl/PygameAloysioAndreSebastiao/wiki/GameObject), this means it has a _start_ and a _update_. Additionally the Scene has a _loop_ function which handles the game loop.
+## Working details
 
-## Attributes and functionalities
+The core code initializes Pygame, sets the display in the renderer, sets the game name and initializes the [SceneManager](https://github.com/aloysiogl/PygameAloysioAndreSebastiao/wiki/SceneManager). _Core.start("name")_ should be called to initialize the game.
 
-The Scene holds a list of colliders and a list of game objects. It also has the capabilities of adding a game object and ending itself.
+OBS.: It is important to set the game scenes using the scene manager before initializing the game.

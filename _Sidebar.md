@@ -1,3 +1,1 @@
-dad
-asdasd
-asd
+Go back to the [repo](https://github.com/aloysiogl/PygameAloysioAndreSebastiao/), check how to [contribute](https://github.com/aloysiogl/PygameAloysioAndreSebastiao/blob/master/docs/CONTRIBUTING.md) or check [licence](https://github.com/aloysiogl/PygameAloysioAndreSebastiao/blob/master/docs/LICENCE.md).

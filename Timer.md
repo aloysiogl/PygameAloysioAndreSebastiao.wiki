@@ -1,0 +1,1 @@
+The Timer is responsible for giving time reference to the game objects. This means that it is able to give the current time and the time duration of a frame (for constant speed in different fps).

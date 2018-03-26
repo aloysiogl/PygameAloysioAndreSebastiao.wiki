@@ -4,3 +4,7 @@ Components are a essential part of a [GameObject](https://github.com/aloysiogl/P
 
 ## Types of components
 
+* [Colliders](https://github.com/aloysiogl/PygameAloysioAndreSebastiao/wiki/Colliders)
+* [Materials](https://github.com/aloysiogl/PygameAloysioAndreSebastiao/wiki/Materials)
+* [Meshes](https://github.com/aloysiogl/PygameAloysioAndreSebastiao/wiki/Meshes)
+* [Transform](https://github.com/aloysiogl/PygameAloysioAndreSebastiao/wiki/Transform)

@@ -20,4 +20,4 @@ Components:
 * [Colliders](https://github.com/aloysiogl/PygameAloysioAndreSebastiao/wiki/Colliders)
 * [Materials](https://github.com/aloysiogl/PygameAloysioAndreSebastiao/wiki/Materials)
 * [Meshes](https://github.com/aloysiogl/PygameAloysioAndreSebastiao/wiki/Meshes)
-* [Tranform](https://github.com/aloysiogl/PygameAloysioAndreSebastiao/wiki/Transform)
+* [Transform](https://github.com/aloysiogl/PygameAloysioAndreSebastiao/wiki/Transform)

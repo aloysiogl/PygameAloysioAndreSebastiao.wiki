@@ -1,0 +1,1 @@
+The SceneManager is responsible for managing the change of Scenes. It has capabilities of changing scenes, adding scenes, getting the current scene etc.

@@ -1,1 +1,1 @@
-Custom footer
+Go back to [Home](https://github.com/aloysiogl/PygameAloysioAndreSebastiao/wiki/Home), [frame](https://github.com/aloysiogl/PygameAloysioAndreSebastiao/wiki/frame) or [structure](https://github.com/aloysiogl/PygameAloysioAndreSebastiao/wiki/structure)

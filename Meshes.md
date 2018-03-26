@@ -1,6 +1,6 @@
 # Overview
 
-The mesh is a component which defines the shape of an object. In other words the mesh is the skeleton of an object. Meshes can be used to render images of objects (as they are associated with a [Material](https://github.com/aloysiogl/PygameAloysioAndreSebastiao/wiki/Material)) or can be used with [Colliders](https://github.com/aloysiogl/PygameAloysioAndreSebastiao/wiki/Colliders).
+The mesh is a component which defines the shape of an object. In other words the mesh is the skeleton of an object. Meshes can be used to render images of objects (as they are associated with [Materials](https://github.com/aloysiogl/PygameAloysioAndreSebastiao/wiki/Materials)) or can be used with [Colliders](https://github.com/aloysiogl/PygameAloysioAndreSebastiao/wiki/Colliders).
 
 # Types of meshes
 

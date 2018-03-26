@@ -8,7 +8,7 @@ A game object is basically everything used in the game within a [Scene](https://
 
 Every game object has only one attribute a [Transform](https://github.com/aloysiogl/PygameAloysioAndreSebastiao/wiki/Transform). Below it is possible to see the GameObject implementation.
 
-`class GameObject:
+class GameObject:
 
     def __init__(self, transform):
         """
@@ -53,4 +53,4 @@ Every game object has only one attribute a [Transform](https://github.com/aloysi
 
         SceneManager.get_current_scene().game_objects_list.remove(self)
         if hasattr(self, 'collider'):
-            del SceneManager.get_current_scene().colliders_map[self]`
+            del SceneManager.get_current_scene().colliders_map[self]

@@ -3,10 +3,29 @@ The structure contains "Infinity Shooter" game objetcs. Among its elements, we h
 The structure also contains the game scenes, divided into three types: Main Scene, Menu Scene and Score Scene. Main Scene, as its name says, is related to to most of the game in itself, where most game objects interact. Menu Scene stands for the Menu of the game. Finally, Score Scene corresponds to the scene where the highests scores appear and the player can put its name with its score.
 
 Game Objetcs:
-* https://github.com/aloysiogl/PygameAloysioAndreSebastiao/wiki/Background-Animator/_history
-* Main Objects
-* Menu Objects
-* Score Objects
+* Background Animator:
+  * Reverse Star
+  * Reverse Star Creator
+  * Star
+  * Star Creator
+* Main Objects:
+  * Enemies
+  * Black Layer
+  * Black Wrap
+  * Current Score
+  * Enemy Genarator
+  * Enemy Shot
+  * Life Bar
+  * Main Controller
+  * Main Shot
+  * Player
+* Menu Objects:
+  * Menu Controller
+  * Menu Text
+  * Start Text
+* Score Objects:
+  * Score Controller
+  * Score Text
 
 Game Scenes:
 * Main Scene

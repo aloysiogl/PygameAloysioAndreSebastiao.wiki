@@ -1,0 +1,1 @@
+Score Scene corresponds to the scene where the highests scores appear and the player can put its name with its score.

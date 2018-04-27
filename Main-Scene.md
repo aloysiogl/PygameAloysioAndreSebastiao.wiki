@@ -1,0 +1,1 @@
+Main Scene, as its name says, is related to to most of the game in itself, where most game objects interact.

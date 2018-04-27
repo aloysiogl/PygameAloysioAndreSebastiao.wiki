@@ -1,0 +1,1 @@
+Menu Scene is related to the initial scene, where the player press space to start the game
